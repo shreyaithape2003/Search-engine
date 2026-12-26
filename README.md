@@ -1,4 +1,4 @@
-# EduSearch
+# EduSearch (WIP)
 
 EduSearch is a specialized search experience for discovering publicly
 accessible educational resources across school, university, professional,
